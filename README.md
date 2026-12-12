@@ -225,7 +225,7 @@ Estas cuentas ya vienen creadas en `db.sqlite3` (y se regeneran con `python mana
 
 ### 3.1 Paso 1: Importar la Colección Oficial en Postman
 1. Con el servidor corriendo (`python manage.py runserver`), abra **Postman**.
-2. Haga clic en **Import** (esquina superior izquierda) y seleccione el archivo [`postman/PrestaLab.postman_collection.json`](postman/PrestaLab.postman_collection.json).
+2. Haga clic en **Import** (esquina superior izquierda) y seleccione el archivo [`prestalab_api/postman/PrestaLab.postman_collection.json`](prestalab_api/postman/PrestaLab.postman_collection.json).
 3. Se cargará la colección **`PrestaLab - Evaluación 4 (API RESTful Completa)`** con **4 carpetas temáticas** y **33 solicitudes** preconfiguradas sobre `{{base_url}}` (`http://127.0.0.1:8000`).
 
 ### 3.2 Paso 2: Iniciar Sesión y Renovar Tokens JWT Automáticamente
@@ -396,7 +396,7 @@ prestalab_api/
 
 <div align="center">
 
-![Modelo Entidad-Relación (MER) Oficial — PrestaLab](docs/diagramas/MER_PrestaLab.png)
+![Modelo Entidad-Relación (MER) Oficial — PrestaLab](prestalab_api/docs/diagramas/MER_PrestaLab.png)
 
 *Figura 6.1: Modelo Entidad-Relación (MER) normalizado de PrestaLab con relaciones `ON DELETE PROTECT` e índice único parcial.*
 
@@ -680,8 +680,8 @@ En cumplimiento del **Apartado 9 de las instrucciones**, **Benjamín Antipa** y 
 | **📋 API de Préstamos** | `http://127.0.0.1:8000/api/prestamos/` | Registro y consulta de préstamos según permisos del usuario. |
 | **✅ Acción de Devolución** | `POST http://127.0.0.1:8000/api/prestamos/<id>/devolver/` | Registro automático de `fecha_devolucion` y liberación del equipo. |
 | **⚙️ Panel Django Admin** | `http://127.0.0.1:8000/admin/` | Gestión local de usuarios y perfiles (`admin` / `admin`). |
-| **📮 Colección de Postman** | [`postman/PrestaLab.postman_collection.json`](postman/PrestaLab.postman_collection.json) | 33 solicitudes exportadas con captura automática de tokens. |
-| **📄 Documento de Evidencias** | [`docs/evidencias/Evidencias_Pruebas_PrestaLab.docx`](docs/evidencias/Evidencias_Pruebas_PrestaLab.docx) | Informe de pruebas con respuestas JSON sanitizadas y 20 capturas PNG. |
+| **📮 Colección de Postman** | [`prestalab_api/postman/PrestaLab.postman_collection.json`](prestalab_api/postman/PrestaLab.postman_collection.json) | 33 solicitudes exportadas con captura automática de tokens. |
+| **📄 Documento de Evidencias** | [`prestalab_api/docs/evidencias/Evidencias_Pruebas_PrestaLab.docx`](prestalab_api/docs/evidencias/Evidencias_Pruebas_PrestaLab.docx) | Informe de pruebas con respuestas JSON sanitizadas y 20 capturas PNG. |
 
 ---
 
