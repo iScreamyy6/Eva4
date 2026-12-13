@@ -79,7 +79,8 @@
               ],
               "path": [
                 "api",
-                "token"
+                "token",
+                ""
               ]
             },
             "description": "Obtiene tokens JWT (access y refresh) para admin (is_staff=True).",
@@ -139,7 +140,8 @@
               ],
               "path": [
                 "api",
-                "token"
+                "token",
+                ""
               ]
             },
             "description": "Obtiene tokens JWT para usuario1 (is_staff=False).",
@@ -197,7 +199,8 @@
               ],
               "path": [
                 "api",
-                "token"
+                "token",
+                ""
               ]
             },
             "description": "Obtiene tokens JWT para usuario2 (is_staff=False).",
@@ -254,7 +257,8 @@
               ],
               "path": [
                 "api",
-                "token"
+                "token",
+                ""
               ]
             },
             "description": "Comprueba que credenciales incorrectas sean rechazadas con código 401 Unauthorized.",
@@ -310,7 +314,8 @@
               "path": [
                 "api",
                 "token",
-                "refresh"
+                "refresh",
+                ""
               ]
             },
             "description": "Renueva el token de acceso enviando el refresh token vigente.",
@@ -363,7 +368,8 @@
               ],
               "path": [
                 "api",
-                "equipos"
+                "equipos",
+                ""
               ]
             },
             "description": "Verifica que consultar un endpoint protegido sin encabezado Authorization devuelva 401 Unauthorized.",
@@ -404,7 +410,8 @@
               ],
               "path": [
                 "api",
-                "equipos"
+                "equipos",
+                ""
               ]
             },
             "description": "Verifica que un token Bearer inválido reciba 401 Unauthorized con mensaje comprensible en español.",
@@ -457,7 +464,8 @@
               ],
               "path": [
                 "api",
-                "categorias"
+                "categorias",
+                ""
               ]
             },
             "description": "Cualquier usuario autenticado puede consultar el listado de categorías.",
@@ -506,7 +514,8 @@
               "path": [
                 "api",
                 "categorias",
-                "1"
+                "1",
+                ""
               ]
             },
             "description": "Consulta el detalle de la categoría Notebooks (id=1).",
@@ -559,7 +568,8 @@
               ],
               "path": [
                 "api",
-                "categorias"
+                "categorias",
+                ""
               ]
             },
             "description": "El administrador crea una nueva categoría válida en el catálogo.",
@@ -623,7 +633,8 @@
               ],
               "path": [
                 "api",
-                "categorias"
+                "categorias",
+                ""
               ]
             },
             "description": "Comprueba unicidad insensible a mayúsculas/minúsculas en el nombre de categoría.",
@@ -686,7 +697,8 @@
               "path": [
                 "api",
                 "categorias",
-                "{{categoria_creada_id}}"
+                "{{categoria_creada_id}}",
+                ""
               ]
             },
             "description": "Actualiza parcialmente la descripción de la categoría creada.",
@@ -744,7 +756,8 @@
               "path": [
                 "api",
                 "categorias",
-                "1"
+                "1",
+                ""
               ]
             },
             "description": "Impide eliminar la categoría Notebooks porque posee equipos asociados.",
@@ -802,7 +815,8 @@
               ],
               "path": [
                 "api",
-                "equipos"
+                "equipos",
+                ""
               ]
             },
             "description": "Verifica que un usuario sin is_staff reciba 403 Forbidden al intentar crear un equipo.",
@@ -859,7 +873,8 @@
               ],
               "path": [
                 "api",
-                "equipos"
+                "equipos",
+                ""
               ]
             },
             "description": "Lista el catálogo completo de equipos informando el atributo calculado disponible.",
@@ -909,7 +924,8 @@
               ],
               "path": [
                 "api",
-                "equipos"
+                "equipos",
+                ""
               ],
               "query": [
                 {
@@ -968,7 +984,8 @@
               ],
               "path": [
                 "api",
-                "equipos"
+                "equipos",
+                ""
               ]
             },
             "description": "El administrador registra un nuevo equipo válido asociado a la categoría creada.",
@@ -1032,7 +1049,8 @@
               ],
               "path": [
                 "api",
-                "equipos"
+                "equipos",
+                ""
               ]
             },
             "description": "Comprueba que no se permita registrar un equipo con un código ya existente (NB-001).",
@@ -1095,7 +1113,8 @@
               "path": [
                 "api",
                 "equipos",
-                "{{equipo_creado_id}}"
+                "{{equipo_creado_id}}",
+                ""
               ]
             },
             "description": "Actualiza todos los campos editables del equipo creado sin duplicar el registro.",
@@ -1153,7 +1172,8 @@
               "path": [
                 "api",
                 "equipos",
-                "3"
+                "3",
+                ""
               ]
             },
             "description": "Intenta eliminar el equipo PRY-001 (id=3), que tiene préstamos registrados en el historial. Se rechaza con 409 Conflict.",
@@ -1207,7 +1227,8 @@
               "path": [
                 "api",
                 "equipos",
-                "{{equipo_creado_id}}"
+                "{{equipo_creado_id}}",
+                ""
               ]
             },
             "description": "Marca un equipo como inactivo (activo: false) sin perder su registro.",
@@ -1265,7 +1286,8 @@
               "path": [
                 "api",
                 "equipos",
-                "9999"
+                "9999",
+                ""
               ]
             },
             "description": "Verifica código 404 Not Found y mensaje claro ante un identificador inexistente.",
@@ -1323,7 +1345,8 @@
               ],
               "path": [
                 "api",
-                "prestamos"
+                "prestamos",
+                ""
               ]
             },
             "description": "Registra un préstamo sobre el equipo disponible NB-001 (id=1). El solicitante y fecha_prestamo se asignan automáticamente.",
@@ -1389,7 +1412,8 @@
               ],
               "path": [
                 "api",
-                "prestamos"
+                "prestamos",
+                ""
               ]
             },
             "description": "Usuario de Prueba 2 intenta solicitar el mismo equipo NB-001 (id=1) mientras Usuario de Prueba 1 mantiene su préstamo vigente.",
@@ -1451,7 +1475,8 @@
               ],
               "path": [
                 "api",
-                "prestamos"
+                "prestamos",
+                ""
               ]
             },
             "description": "Intenta solicitar el equipo CAM-001 (id=4), que se encuentra inactivo (activo=false).",
@@ -1513,7 +1538,8 @@
               ],
               "path": [
                 "api",
-                "prestamos"
+                "prestamos",
+                ""
               ]
             },
             "description": "Verifica que la API rechace solicitudes que intenten imponer el campo solicitante en el cuerpo JSON.",
@@ -1570,7 +1596,8 @@
               ],
               "path": [
                 "api",
-                "prestamos"
+                "prestamos",
+                ""
               ]
             },
             "description": "Un usuario común únicamente obtiene sus propios préstamos.",
@@ -1619,7 +1646,8 @@
               "path": [
                 "api",
                 "prestamos",
-                "1"
+                "1",
+                ""
               ]
             },
             "description": "Usuario de Prueba 2 intenta consultar el detalle del préstamo #1 perteneciente a Usuario de Prueba 1. Se rechaza con 403 Forbidden.",
@@ -1673,7 +1701,8 @@
               "path": [
                 "api",
                 "prestamos",
-                "{{prestamo_creado_id}}"
+                "{{prestamo_creado_id}}",
+                ""
               ]
             },
             "description": "Verifica que no se permita cambiar el equipo ni el solicitante de un préstamo ya registrado.",
@@ -1731,7 +1760,8 @@
               "path": [
                 "api",
                 "prestamos",
-                "{{prestamo_creado_id}}"
+                "{{prestamo_creado_id}}",
+                ""
               ]
             },
             "description": "Comprueba que los préstamos no puedan eliminarse mediante la API para conservar el historial.",
@@ -1786,7 +1816,8 @@
                 "api",
                 "prestamos",
                 "{{prestamo_creado_id}}",
-                "devolver"
+                "devolver",
+                ""
               ]
             },
             "description": "Registra automáticamente la fecha de devolución del préstamo y libera el equipo NB-001.",
@@ -1853,7 +1884,8 @@
                 "api",
                 "prestamos",
                 "{{prestamo_creado_id}}",
-                "devolver"
+                "devolver",
+                ""
               ]
             },
             "description": "Verifica que un préstamo ya devuelto no pueda devolverse nuevamente.",
@@ -1910,7 +1942,8 @@
               ],
               "path": [
                 "api",
-                "prestamos"
+                "prestamos",
+                ""
               ]
             },
             "description": "El administrador puede consultar la totalidad de los préstamos del sistema.",
